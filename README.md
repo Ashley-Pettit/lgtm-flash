@@ -2,7 +2,10 @@
 
 Every time Claude changes your code, the **LGTM Lines** container ship sails across above the prompt.
 
-![The LGTM Lines ship at sea, its L, G and T containers glowing on deck](assets/screenshot-wide.png)
+[![What the scanner says this mod can reach](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/Ashley-Pettit--lgtm-flash--lgtm-flash-reach.svg)](https://mods.aidojo.si/#Ashley-Pettit--lgtm-flash--lgtm-flash)
+[![Validation result](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/Ashley-Pettit--lgtm-flash--lgtm-flash-validates.svg)](https://mods.aidojo.si/#Ashley-Pettit--lgtm-flash--lgtm-flash)
+
+![The whole voyage: the ship sails in, L, G, T and M drop onto its deck, and LOOKS GOOD TO ME appears above them](assets/demo.gif)
 
 ## How to install
 
