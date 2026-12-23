@@ -1,13 +1,57 @@
 # lgtm-flash
 
-Every time Claude changes your code, the **LGTM Lines** container ship sails across above the prompt.
-
-[![What the scanner says this mod can reach](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/Ashley-Pettit--lgtm-flash--lgtm-flash-reach.svg)](https://mods.aidojo.si/#Ashley-Pettit--lgtm-flash--lgtm-flash)
-[![Validation result](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/Ashley-Pettit--lgtm-flash--lgtm-flash-validates.svg)](https://mods.aidojo.si/#Ashley-Pettit--lgtm-flash--lgtm-flash)
+Every time Claude changes your code, a container ship sails across the screen and drops **L**, **G**, **T** and **M** on its deck. LGTM is short for "looks good to me". It does nothing useful. It's great.
 
 ![The whole voyage: the ship sails in, L, G, T and M drop onto its deck, and LOOKS GOOD TO ME appears above them](assets/demo.gif)
 
-## How to install
+## Get started (ask Claude to do it)
+
+You need the [Claude desktop app](https://claude.ai/download) on a Windows PC or Mac, and any paid Claude plan (the free plan doesn't include the **Code** tab).
+
+1. Open the Claude desktop app and go to the **Code** tab.
+2. Copy this, paste it in and send it:
+
+   ```
+   Install the lgtm-flash mod for me from https://github.com/Ashley-Pettit/lgtm-flash
+   Read the README and follow the "Notes for Claude" section.
+   ```
+
+3. Claude asks before it runs anything. Approve it to carry on.
+4. When it says it's finished, close Claude completely and open it again.
+5. Go to the **Code** tab, type `/lgtm` and press Enter. The ship sails past.
+
+Rather not ask Claude? You can [paste one line instead](#install-by-hand).
+
+## Things to try
+
+- `/lgtm` launches the ship any time you like.
+- `/lgtm 120` launches it bragging about 120 lines of code.
+- Or just ask Claude to change some code. The ship turns up by itself.
+
+---
+
+# The nerdy bit
+
+Everything below is for people who want to do it by hand or know how it works.
+
+## Notes for Claude
+
+If someone asked you to install this for them, do it in this order:
+
+1. Find Claude Code's command. Try `claude`, then `~/.local/bin/claude`. On Windows also look for `claude.exe` in `%APPDATA%\Claude\claude-code`, which is the desktop app's own copy.
+2. Run these, one at a time:
+
+   ```
+   claude plugin marketplace add https://raw.githubusercontent.com/Ashley-Pettit/lgtm-flash/prod/catalog.json
+   claude plugin install lgtm-flash@lgtm-flash
+   ```
+
+   If it says the marketplace is already added, run `claude plugin marketplace update lgtm-flash`, then `claude plugin update lgtm-flash@lgtm-flash`.
+3. If there's no `claude` command anywhere, point them to the one-line install under [Install by hand](#install-by-hand).
+4. Check it's there with `claude plugin list`.
+5. Ask them to close Claude completely and open it again, then type `/lgtm` in the **Code** tab to see the ship.
+
+## Install by hand
 
 You paste one line. It works even if you only have the Claude desktop app.
 
@@ -33,7 +77,7 @@ You paste one line. It works even if you only have the Claude desktop app.
 
 3. Wait until it says **Done**. Then close Claude and open it again.
 
-### Try it
+### Try it out
 
 In the Claude desktop app, open the Code tab, type `/lgtm` and press Enter. The ship sails past.
 
@@ -77,3 +121,8 @@ The ship, the glowing containers and the header strip are a tribute to [LGTM (Lo
 ## License
 
 MIT
+
+## Checks by the mod catalogue
+
+[![What the scanner says this mod can reach](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/Ashley-Pettit--lgtm-flash--lgtm-flash-reach.svg)](https://mods.aidojo.si/#Ashley-Pettit--lgtm-flash--lgtm-flash)
+[![Validation result](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/Ashley-Pettit--lgtm-flash--lgtm-flash-validates.svg)](https://mods.aidojo.si/#Ashley-Pettit--lgtm-flash--lgtm-flash)
